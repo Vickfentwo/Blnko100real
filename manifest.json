@@ -1,0 +1,21 @@
+{
+  "name": "Blnko",
+  "short_name": "Ouch",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#E6BBFA",
+  "theme_color": "#E6BBFA",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "logo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+body {
+  margin: 0;
+  background: #ea92f1;
+  color: rgb(23, 27, 252);
+  font-family: Rockwell, Georgia, serif;
+  text-align: center;
+}
+
+#titulo {
+  font-size: clamp(24px, 6vw, 40px);
+  margin-top: 10px;
+}
+
+#score {
+  font-size: clamp(18px, 5vw, 32px);
+  margin-bottom: 10px;
+}
+
+#cambiarPersonaje {
+  padding: 8px 15px;
+  font-size: 14px;
+  background: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+canvas {
+  display: block;
+  margin: auto;
+  border-radius: 20px;
+}
